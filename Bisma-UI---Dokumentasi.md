@@ -222,6 +222,36 @@ Wrapper / pembungkus utama dari UI
 | Property  | Deskripsi  | Tipe  | Default  |
 | ------------ | ------------ | ------------ | ------------ |
 | miniSidebar  | Element UI yang akan mengisi mini sidebar  | `<MiniSidebar>`  | -  |
-| mainSidebar | Elemet UI yang akan mengisi main sidebar  | `<MenuList>`  | -  |
-| module | Elemet UI yang akan mengisi main module  | `JSON`  | -  |
-| content | Elemet UI yang akan mengisi main content  | `HTML/JSX`  | -  |
+| mainSidebar | Element UI yang akan mengisi main sidebar  | `<MenuList>`  | -  |
+| module | Element UI yang akan mengisi main module  | `JSON`  | -  |
+| content | Element UI yang akan mengisi main content  | `HTML/JSX`  | -  |
+
+## MenuList
+Digunakan untuk membungkus `<Menu>` dan `<Submenu>`
+
+| Property  | Deskripsi  | Tipe  | Default  |
+| ------------ | ------------ | ------------ | ------------ |
+| children  | Element yang akan dimasukkan sebagai menu / submenu  | `<Menu>`  | -  |
+
+## Menu
+Digunakan untuk membungkus `<Menu>` dan `<Submenu>` didalam sidebar
+
+| Property  | Deskripsi  | Tipe  | Default  |
+| ------------ | ------------ | ------------ | ------------ |
+| url  | URL yang dituju ketika menu di klik  | `String`  | -  |
+| content | Element UI yang akan ditampilkan  | `HTML/JSX`  | -  |
+
+## SubMenu
+Sebagai submenu / children dari `<Menu>`
+
+| Property  | Deskripsi  | Tipe  | Default  |
+| ------------ | ------------ | ------------ | ------------ |
+| url  | URL yang dituju ketika menu di klik  | `String`  | -  |
+| children | Element UI yang akan ditampilkan  | `HTML/JSX`  | -  |
+
+## MiniSidebar
+Wrapper / pembungkus mini sidebar dalam UI
+
+| Property  | Deskripsi  | Tipe  | Default  |
+| ------------ | ------------ | ------------ | ------------ |
+| children | Element UI yang akan ditampilkan  | `HTML/JSX`  | -  |
