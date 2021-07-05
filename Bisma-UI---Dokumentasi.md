@@ -1,7 +1,7 @@
 # Background
 Motivasi pengembangan bisma-ui dilakukan untuk mempercepat pengembangan UI serta memudahkan koordinasi antar developer baik dari internal developer maupun eksternal. Template bisma-ui dibuat menggunakan [Mazer](https://github.com/zuramai/mazer) yang dimodifikasi sedemikian rupa agar sesuai dengan desain UI bisma.
 
-# Penggunaan
+# Instalasi
 Bisma-ui tersedia di npm dan dapat di install dengan perintah command line. Berikut adalah tahapan instalasi dan penggunaan :
 1. Install bisma-ui
 `npm i bisma-ui`
@@ -10,6 +10,18 @@ Bisma-ui tersedia di npm dan dapat di install dengan perintah command line. Beri
 `@import url('https://firecek.com/cdn-bisma/assets/css/main.css');`
 
 3. Installasi sudah selesai.
+
+# Penggunaan
+Sebelum ke implementasi kode, dibawah adalah gambar building block yang membangun bisma-ui menjadi satu kesatuan. 
+![Bisma-UI building block](https://raw.githubusercontent.com/itbromindo/bisma-ui/main/docs/bisma-ui-building-block.png)
+
+Buidling block bisma-ui erdiri dari :
+1. Mini sidebar
+2. Main sidebar
+3. Module
+4. Content
+
+Contoh kode :
 ```sh
 import Menu from './lib/component/menu';
 import MenuList from './lib/component/menuList';
@@ -117,5 +129,3 @@ function App() {
 
 export default App;
 ```
-
-![Bisma-UI building block](https://raw.githubusercontent.com/itbromindo/bisma-ui/main/docs/bisma-ui-building-block.png)
