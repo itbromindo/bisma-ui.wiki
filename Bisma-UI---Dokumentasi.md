@@ -14,7 +14,11 @@ Bisma-ui tersedia di npm dan dapat di install dengan perintah command line. Beri
 # Penggunaan
 Sebelum ke implementasi kode, dibawah adalah gambar building block yang membangun bisma-ui menjadi satu kesatuan. 
 
-![Bisma-UI building block](https://raw.githubusercontent.com/itbromindo/bisma-ui/main/docs/bisma-ui-building-block.png)
+## Layout 1 (`<Template1/>`)
+![Bisma-UI building block](https://github.com/itbromindo/bisma-ui/blob/main/docs/template1.png?raw=true)
+
+## Layout 2 (`<Template2/>`)
+![Bisma-UI building block](https://github.com/itbromindo/bisma-ui/blob/main/docs/template2.png?raw=true)
 
 Buidling block bisma-ui erdiri dari :
 1. Mini sidebar. Contoh kode :
