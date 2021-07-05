@@ -215,3 +215,13 @@ export default App;
 ```
 
 # API
+
+## Template
+Wrapper / pembungkus utama dari UI
+
+| Property  | Deskripsi  | Tipe  | Default  |
+| ------------ | ------------ | ------------ | ------------ |
+| miniSidebar  | Element UI yang akan mengisi mini sidebar  | `<MiniSidebar>`  | -  |
+| mainSidebar | Elemet UI yang akan mengisi main sidebar  | `<MenuList>`  | -  |
+| module | Elemet UI yang akan mengisi main module  | `JSON`  | -  |
+| content | Elemet UI yang akan mengisi main content  | `HTML/JSX`  | -  |
