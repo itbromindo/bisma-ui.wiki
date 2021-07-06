@@ -159,6 +159,12 @@ function App() {
           }
         ]}
 
+        profile={
+            <a href="/some-icon">
+                <img src={'./assets/icons/avatar.svg'} alt="avatar" />
+            </a>
+        }
+
         mainSidebar={
           <MenuList>
             <Menu url="/" content={
